@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GitHub Animation</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0f172a;
+  overflow: hidden;
+}
+
+.ball {
+  width: 70px;
+  height: 70px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  animation: slide 3s infinite alternate ease-in-out,
+             bounce 1s infinite ease-in-out,
+             color 2s infinite linear;
+}
+
+@keyframes slide {
+  from { left: 5%; }
+  to { left: 85%; }
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-140px); }
+}
+
+@keyframes color {
+  0% { background: red; }
+  50% { background: yellow; }
+  100% { background: cyan; }
+}
+</style>
+</head>
+
+<body>
+  <div class="ball"></div>
+</body>
+</html>
